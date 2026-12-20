@@ -13,13 +13,13 @@ hero:
 features:
   - icon: 🐧
     title: Comandos Linux
-    details: Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema.
+    details: "Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema."
     link: /linux/01-navegacion
     linkText: Ir al módulo
   - icon: 📝
     title: Próximo Módulo
-    details: Espacio reservado para tu siguiente guía o curso técnico.
+    details: "Espacio reservado para tu siguiente guía o curso técnico."
   - icon: 🚀
     title: Próximo Módulo
-    details: Espacio reservado para futuros apuntes.
+    details: "Espacio reservado para futuros apuntes."
 ---
