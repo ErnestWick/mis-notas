@@ -1,25 +1,25 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: "My Awesome Project"
-  text: "A VitePress Site"
-  tagline: My great project tagline
+  name: "Mis Notas"
+  text: "Guías y Cursos Técnicos"
+  tagline: "Apuntes estructurados paso a paso con ejemplos prácticos y comandos listos para usar."
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Empezar con Comandos Linux
+      link: /linux/01-navegacion
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - icon: 🐧
+    title: Comandos Linux
+    details: Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema.
+    link: /linux/01-navegacion
+    linkText: Ir al módulo
+  - icon: 📝
+    title: Próximo Módulo
+    details: Espacio reservado para tu siguiente guía o curso técnico.
+  - icon: 🚀
+    title: Próximo Módulo
+    details: Espacio reservado para futuros apuntes.
 ---
-
