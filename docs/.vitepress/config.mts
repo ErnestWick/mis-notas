@@ -16,7 +16,8 @@ export default defineConfig({
           items: [
             { text: '1.1 Navegación básica', link: '/linux/01-navegacion' },
             { text: '1.2 Comandos de archivos y directorios', link: '/linux/02-archivos-y-directorios' },
-            { text: '1.3 lectura y visualizacion', link: '/linux/03-lectura-y-visualizacion' },
+            { text: '1.3 Lectura y visualización', link: '/linux/03-lectura-y-visualizacion' },
+            {text:'  1.4 Comodines y productividad', link:'/linux/04-comodines-y-productividad'},
           ]
         }
       ]
