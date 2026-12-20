@@ -17,13 +17,14 @@ export default defineConfig({
             { text: '1.1 Navegación básica', link: '/linux/01-navegacion' },
             { text: '1.2 Comandos de archivos y directorios', link: '/linux/02-archivos-y-directorios' },
             { text: '1.3 Lectura y visualización', link: '/linux/03-lectura-y-visualizacion' },
-            {text:'  1.4 Comodines y productividad', link:'/linux/04-comodines-y-productividad'},
+            { text: '1.4 Comodines y productividad', link:'/linux/04-comodines-y-productividad'},
           ]
         },
         {
           text: '2. Gestión de Archivos y Directorios',
           items: [
             { text: '2.1 Jerarquia de carpetas', link: '/linux/05-jerarquia-de-carpetas' },
+            {text: '2.2 El superusuario (sudo)', link: '/linux/06-superusuario-sudo' }
           ]
         }
       ]
