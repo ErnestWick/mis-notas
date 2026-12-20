@@ -14,7 +14,8 @@ export default defineConfig({
         {
           text: '1. Fundamentos de Terminal',
           items: [
-            { text: '1.1 Navegación básica', link: '/linux/01-navegacion' }
+            { text: '1.1 Navegación básica', link: '/linux/01-navegacion' },
+            { text: '1.2 Comandos de archivos y directorios', link: '/linux/02-archivos-directorios' }
           ]
         }
       ]
