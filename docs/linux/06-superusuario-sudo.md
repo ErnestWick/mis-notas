@@ -1,6 +1,6 @@
 # 2.2 El superusuario (`sudo`, `su` y buenas prácticas)
 
-En Linux existe una separación estricta entre los usuarios normales y el administrador del sistema (**`root`**). Mientras que tu usuario (`ernesto`) solo puede modificar archivos dentro de su carpeta personal (`/home/ernesto`), el usuario `root` tiene control absoluto sobre todo el equipo.
+En Linux existe una separación estricta entre los usuarios normales y el administrador del sistema (**`root`**). Mientras que tu usuario (`jamesdoe`) solo puede modificar archivos dentro de su carpeta personal (`/home/jamesdoe`), el usuario `root` tiene control absoluto sobre todo el equipo.
 
 ## Ejecutar un comando como administrador (`sudo`)
 El comando `sudo` (*Superuser Do*) te permite ejecutar **un único comando puntual** con privilegios de administrador sin abandonar tu sesión normal:
