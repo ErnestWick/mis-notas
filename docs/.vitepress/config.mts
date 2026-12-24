@@ -51,7 +51,27 @@ export default defineConfig({
             { text: '2.3 Ignorar archivos (.gitignore)', link: '/git/07-ignorar-archivos' },
             { text: '2.4 Mover y eliminar archivos', link: '/git/08-mover-y-eliminar' },
           ]
+        },
+        {
+          text: '3. Deshacer Cambios y Corrección de Errores',
+          items: [
+            { text: '3.1 Descartar cambios locales (git restore)', link: '/git/09-descartar-cambios-restore' },
+            { text: '3.2 Retroceder en el historial (git reset)', link: '/git/10-retroceder-historial-reset' },
+            { text: '3.3 Revertir commits públicos (git revert)', link: '/git/11-revertir-commits-revert' },
+            { text: '3.4 Corregir el último commit (--amend)', link: '/git/12-corregir-ultimo-commit-amend' },
+          ]
+        },
+        {
+          text: '4. Ramas (Branches) y Flujos de Integración',
+          items: [
+            { text: '4.1 Fundamentos y gestión de ramas', link: '/git/13-gestion-de-ramas' },
+            { text: '4.2 Fusión de ramas (git merge)', link: '/git/14-fusion-de-ramas-merge' },
+            { text: '4.3 Reorganización limpia (git rebase)', link: '/git/15-reorganizacion-rebase' },
+            { text: '4.4 Guardado temporal (git stash)', link: '/git/16-guardado-temporal-stash' },
+            { text: '4.5 Traer commits específicos (cherry-pick)', link: '/git/17-traer-commits-cherry-pick' },
+          ]
         }
+
       ]
     }
   }
