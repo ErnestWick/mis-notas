@@ -37,6 +37,8 @@ export default defineConfig({
           text: '1. Fundamentos y Primeros Pasos',
           items: [
             { text: '1.1 Introducción a Git y arquitectura', link: '/git/01-introduccion-y-arquitectura' },
+            { text: '1.2 Instalación y configuración inicial', link: '/git/02-instalacion-y-configuracion' },
+
           ]
         }
       ]
