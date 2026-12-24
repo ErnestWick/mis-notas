@@ -26,6 +26,8 @@ export default defineConfig({
             { text: '2.1 Jerarquia de carpetas', link: '/linux/05-jerarquia-de-carpetas' },
             {text: '2.2 El superusuario (sudo)', link: '/linux/06-superusuario-sudo' },
             {text: '2.3 Permisos de archivos y directorios', link: '/linux/07-permisos-chmod' },
+            {text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
+
           ]
         }
       ]
