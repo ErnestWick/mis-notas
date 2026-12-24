@@ -27,6 +27,7 @@ export default defineConfig({
             {text: '2.2 El superusuario (sudo)', link: '/linux/06-superusuario-sudo' },
             {text: '2.3 Permisos de archivos y directorios', link: '/linux/07-permisos-chmod' },
             {text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
+            { text: '2.5 Enlaces simbólicos y duros (ln)', link: '/linux/09-enlaces-ln' },
 
           ]
         }
