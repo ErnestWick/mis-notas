@@ -96,6 +96,12 @@ export default defineConfig({
             { text: '7.4 Automatización (Hooks y Actions)', link: '/git/27-automatizacion-hooks-actions' },
             { text: '7.5 Productividad, alias y lazygit', link: '/git/28-productividad-alias-lazygit' },
           ]
+        },
+        {
+          text: '8. Práctica y Escenarios Reales',
+          items: [
+            { text: '8.1 Recetario de escenarios (De la A a la Z)', link: '/git/29-ejemplos-escenarios-reales' },
+          ]
         }
 
       ]
