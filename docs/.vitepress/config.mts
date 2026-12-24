@@ -38,7 +38,18 @@ export default defineConfig({
           items: [
             { text: '1.1 Introducción a Git y arquitectura', link: '/git/01-introduccion-y-arquitectura' },
             { text: '1.2 Instalación y configuración inicial', link: '/git/02-instalacion-y-configuracion' },
+            { text: '1.3 Iniciar y clonar repositorios', link: '/git/03-iniciar-y-clonar' },
+            { text: '1.4 El ciclo diario de trabajo', link: '/git/04-ciclo-diario' },
 
+          ]
+        },
+        {
+          text: '2. Inspección, Historial y Control de Archivos',
+          items: [
+            { text: '2.1 Exploración del historial', link: '/git/05-exploracion-historial' },
+            { text: '2.2 Comparación de diferencias (git diff)', link: '/git/06-comparacion-diferencias' },
+            { text: '2.3 Ignorar archivos (.gitignore)', link: '/git/07-ignorar-archivos' },
+            { text: '2.4 Mover y eliminar archivos', link: '/git/08-mover-y-eliminar' },
           ]
         }
       ]
