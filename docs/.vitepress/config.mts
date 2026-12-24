@@ -79,6 +79,23 @@ export default defineConfig({
             { text: '5.3 Colaboración (Forks y Pull Requests)', link: '/git/20-colaboracion-github' },
             { text: '5.4 Etiquetas y Releases (git tag)', link: '/git/21-etiquetas-y-releases' },
           ]
+        },
+           {
+          text: '6. Estrategias de Trabajo en Equipo (Workflows)',
+          items: [
+            { text: '6.1 Modelos de ramificación', link: '/git/22-modelos-de-ramificacion' },
+            { text: '6.2 Gestión de proyectos en GitHub', link: '/git/23-gestion-proyectos-github' },
+          ]
+        },
+        {
+          text: '7. Herramientas Avanzadas, Rescate y Automatización',
+          items: [
+            { text: '7.1 Rescate de emergencias (git reflog)', link: '/git/24-rescate-emergencias-reflog' },
+            { text: '7.2 Auditoría y caza de bugs (blame/bisect)', link: '/git/25-auditoria-caza-bugs' },
+            { text: '7.3 Submódulos y worktrees', link: '/git/26-submodulos-y-worktrees' },
+            { text: '7.4 Automatización (Hooks y Actions)', link: '/git/27-automatizacion-hooks-actions' },
+            { text: '7.5 Productividad, alias y lazygit', link: '/git/28-productividad-alias-lazygit' },
+          ]
         }
 
       ]
