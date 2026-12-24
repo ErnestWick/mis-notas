@@ -16,9 +16,11 @@ features:
     details: "Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema."
     link: /linux/01-navegacion
     linkText: Ir al módulo
-  - icon: 📝
-    title: Próximo Módulo
-    details: "Espacio reservado para tu siguiente guía o curso técnico."
+  - icon: 🌿
+    title: Git y GitHub
+    details: "Control de versiones desde cero: commits, ramas, fusión de código, trabajo remoto y flujos en equipo."
+    link: /git/01-introduccion-y-arquitectura
+    linkText: Ir al módulo
   - icon: 🚀
     title: Próximo Módulo
     details: "Espacio reservado para futuros apuntes."
