@@ -16,7 +16,8 @@ features:
     details: "Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema."
     link: /linux/01-navegacion
     linkText: Ir al módulo
-  - icon: 🌿
+  - icon:
+      src: /icons/git.svg
     title: Git y GitHub
     details: "Control de versiones desde cero: commits, ramas, fusión de código, trabajo remoto y flujos en equipo."
     link: /git/01-introduccion-y-arquitectura
