@@ -70,6 +70,15 @@ export default defineConfig({
             { text: '4.4 Guardado temporal (git stash)', link: '/git/16-guardado-temporal-stash' },
             { text: '4.5 Traer commits específicos (cherry-pick)', link: '/git/17-traer-commits-cherry-pick' },
           ]
+        },
+        {
+          text: '5. Trabajo Remoto y Colaboración en GitHub',
+          items: [
+            { text: '5.1 Conexión remota y llaves SSH', link: '/git/18-conexion-remota-y-ssh' },
+            { text: '5.2 Sincronización (push, fetch, pull)', link: '/git/19-sincronizacion-remota' },
+            { text: '5.3 Colaboración (Forks y Pull Requests)', link: '/git/20-colaboracion-github' },
+            { text: '5.4 Etiquetas y Releases (git tag)', link: '/git/21-etiquetas-y-releases' },
+          ]
         }
 
       ]
