@@ -7,7 +7,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Inicio', link: '/' },
-      { text: 'Comandos Linux', link: '/linux/01-navegacion' }
+      { text: 'Comandos Linux', link: '/linux/01-navegacion' },
+      { text: 'Git y GitHub', link: '/git/01-introduccion-y-arquitectura' }
     ],
     sidebar: {
       '/linux/': [
@@ -24,11 +25,18 @@ export default defineConfig({
           text: '2. Gestión de Archivos y Directorios',
           items: [
             { text: '2.1 Jerarquia de carpetas', link: '/linux/05-jerarquia-de-carpetas' },
-            {text: '2.2 El superusuario (sudo)', link: '/linux/06-superusuario-sudo' },
-            {text: '2.3 Permisos de archivos y directorios', link: '/linux/07-permisos-chmod' },
-            {text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
+            { text: '2.2 El superusuario (sudo)', link: '/linux/06-superusuario-sudo' },
+            { text: '2.3 Permisos de archivos y directorios', link: '/linux/07-permisos-chmod' },
+            { text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
             { text: '2.5 Enlaces simbólicos y duros (ln)', link: '/linux/09-enlaces-ln' },
-
+          ]
+        }
+      ],
+      '/git/': [
+        {
+          text: '1. Fundamentos y Primeros Pasos',
+          items: [
+            { text: '1.1 Introducción a Git y arquitectura', link: '/git/01-introduccion-y-arquitectura' },
           ]
         }
       ]
