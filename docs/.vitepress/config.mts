@@ -168,6 +168,32 @@ export default defineConfig({
             { text: '3.3 Desestructuración y Spread / Rest (...)', link: '/javascript/11-desestructuracion-spread-rest' },
             { text: '3.4 Template Literals, Fechas y JSON', link: '/javascript/12-strings-fechas-json' },
           ]
+        },
+        {
+          text: '4. POO, Módulos y Manejo de Errores',
+          items: [
+            { text: '4.1 Clases, constructores y herencia', link: '/javascript/13-clases-herencia' },
+            { text: '4.2 Módulos ES (import / export)', link: '/javascript/14-modulos-es' },
+            { text: '4.3 Manejo de errores (try / catch / finally)', link: '/javascript/15-manejo-errores' },
+          ]
+        },
+        {
+          text: '5. Asincronía y Consumo de APIs',
+          items: [
+            { text: '5.1 El Event Loop y callbacks', link: '/javascript/16-event-loop-callbacks' },
+            { text: '5.2 Promesas (Promise, .then, .catch)', link: '/javascript/17-promesas' },
+            { text: '5.3 Async / Await en la práctica', link: '/javascript/18-async-await' },
+            { text: '5.4 Peticiones HTTP con fetch y APIs REST', link: '/javascript/19-fetch-apis-rest' },
+          ]
+        },
+        {
+          text: '6. JavaScript en el Navegador (DOM) y Práctica',
+          items: [
+            { text: '6.1 Selección y manipulación del DOM', link: '/javascript/20-manipulacion-dom' },
+            { text: '6.2 Eventos del usuario y formularios', link: '/javascript/21-eventos-formularios' },
+            { text: '6.3 Almacenamiento local (localStorage)', link: '/javascript/22-almacenamiento-local' },
+            { text: '6.4 Recetario de proyectos y retos finales', link: '/javascript/23-recetario-proyectos' },
+          ]
         }
       ],
 
