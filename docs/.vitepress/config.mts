@@ -38,6 +38,32 @@ export default defineConfig({
             { text: '3.3 Redirección de entrada y salida (>, >>, 2>/dev/null)', link: '/linux/12-redireccion-entrada-salida' },
             { text: '3.4 Tuberías o pipes (|, wc, sort)', link: '/linux/13-tuberias-pipes-wc-sort' },
           ]
+        },
+        {
+          text: '4. Edición de Texto y Gestión de Software',
+          items: [
+            { text: '4.1 Editores en terminal (nano y vim)', link: '/linux/14-editores-terminal-nano-vim' },
+            { text: '4.2 Gestión de paquetes tradicional (apt)', link: '/linux/15-gestion-paquetes-apt' },
+            { text: '4.3 Paquetes modernos y portables (snap, flatpak, .deb)', link: '/linux/16-paquetes-modernos-snap-flatpak' },
+            { text: '4.4 Compresión y empaquetado (tar, gzip, zip)', link: '/linux/17-compresion-empaquetado-tar-zip' },
+          ]
+        },
+        {
+          text: '5. Monitoreo, Procesos y Almacenamiento',
+          items: [
+            { text: '5.1 Gestión de procesos (ps, top, htop, kill)', link: '/linux/18-gestion-procesos-ps-top-kill' },
+            { text: '5.2 Espacio en disco y particiones (df, du, lsblk)', link: '/linux/19-espacio-disco-particiones' },
+            { text: '5.3 Memoria RAM y hardware (free, lscpu, uname)', link: '/linux/20-memoria-ram-hardware' },
+          ]
+        },
+        {
+          text: '6. Redes y Automatización Básica (Bash)',
+          items: [
+            { text: '6.1 Diagnóstico de red y descargas (ip, ping, curl, wget)', link: '/linux/21-redes-descargas-ip-curl' },
+            { text: '6.2 Conexión remota segura (ssh básico)', link: '/linux/22-conexion-remota-ssh' },
+            { text: '6.3 Tu primer script en Bash', link: '/linux/23-primer-script-bash' },
+            { text: '6.4 Tareas programadas (crontab)', link: '/linux/24-tareas-programadas-crontab' },
+          ]
         }
       ],
       '/git/': [
