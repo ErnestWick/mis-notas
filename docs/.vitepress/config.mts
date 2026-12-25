@@ -8,7 +8,8 @@ export default defineConfig({
     nav: [
       { text: 'Inicio', link: '/' },
       { text: 'Comandos Linux', link: '/linux/01-navegacion' },
-      { text: 'Git y GitHub', link: '/git/01-introduccion-y-arquitectura' }
+      { text: 'Git y GitHub', link: '/git/01-introduccion-y-arquitectura' },
+      { text: 'JavaScript', link: '/javascript/01-introduccion-entorno' }
     ],
     sidebar: {
       '/linux/': [
@@ -136,9 +137,24 @@ export default defineConfig({
           items: [
             { text: '8.1 Recetario de escenarios (De la A a la Z)', link: '/git/29-ejemplos-escenarios-reales' },
           ]
-        }
+        },
+      ],
 
-      ]
+      '/javascript/': 
+      [
+        {
+          text: '1. Fundamentos y Control de Flujo',
+          items: [
+            { text: '1.1 Introducción y entorno (Node.js)', link: '/javascript/01-introduccion-entorno' },
+            { text: '1.2 Variables y tipos de datos', link: '/javascript/02-variables-tipos-datos' },
+            { text: '1.3 Operadores y conversión de tipos', link: '/javascript/03-operadores-conversion' },
+            { text: '1.4 Condicionales y lógica booleana', link: '/javascript/04-condicionales-logica' },
+            { text: '1.5 Bucles e iteraciones', link: '/javascript/05-bucles-iteraciones' },
+          ]
+        }
+      ],
+
+      
     }
   }
 })
