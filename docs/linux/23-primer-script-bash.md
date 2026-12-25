@@ -15,13 +15,13 @@ Escribe el siguiente contenido (la primera línea `#!/bin/bash` se llama *sheban
 #!/bin/bash
 
 # Definición de variables (sin espacios alrededor del signo =)
-USUARIO=\$(whoami)
-FECHA=\$(date +%Y-%m-%d)
-CARPETA_ORIGEN="\$HOME/Documentos"
+USUARIO=$(whoami)
+FECHA=$(date +%Y-%m-%d)
+CARPETA_ORIGEN="$HOME/Documentos"
 
-echo "Hola \$USUARIO, iniciando revisión el día \$FECHA..."
-echo "Espacio ocupado en \$CARPETA_ORIGEN:"
-du -sh "\$CARPETA_ORIGEN"
+echo "Hola $USUARIO, iniciando revisión el día $FECHA..."
+echo "Espacio ocupado en $CARPETA_ORIGEN:"
+du -sh "$CARPETA_ORIGEN"
 ```
 
 ## 2. Dar permisos de ejecución y correrlo
