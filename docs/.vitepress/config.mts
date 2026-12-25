@@ -30,6 +30,14 @@ export default defineConfig({
             { text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
             { text: '2.5 Enlaces simbólicos y duros (ln)', link: '/linux/09-enlaces-ln' },
           ]
+        },{
+          text: '3. Búsqueda, Filtros y Flujo de Datos',
+          items: [
+            { text: '3.1 Búsqueda de archivos y comandos (find, which, whereis)', link: '/linux/10-busqueda-find-which-whereis' },
+            { text: '3.2 Filtrado de texto dentro de archivos (grep)', link: '/linux/11-filtrado-texto-grep' },
+            { text: '3.3 Redirección de entrada y salida (>, >>, 2>/dev/null)', link: '/linux/12-redireccion-entrada-salida' },
+            { text: '3.4 Tuberías o pipes (|, wc, sort)', link: '/linux/13-tuberias-pipes-wc-sort' },
+          ]
         }
       ],
       '/git/': [
