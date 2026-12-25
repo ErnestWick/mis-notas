@@ -151,6 +151,23 @@ export default defineConfig({
             { text: '1.4 Condicionales y lógica booleana', link: '/javascript/04-condicionales-logica' },
             { text: '1.5 Bucles e iteraciones', link: '/javascript/05-bucles-iteraciones' },
           ]
+        },
+        {
+          text: '2. Funciones y Ámbito (Scope)',
+          items: [
+            { text: '2.1 Declaración de funciones, parámetros y retorno', link: '/javascript/06-funciones-parametros-retorno' },
+            { text: '2.2 Expresiones de función y Arrow Functions', link: '/javascript/07-arrow-functions-callbacks' },
+            { text: '2.3 Scope, hoisting y closures', link: '/javascript/08-scope-hoisting-closures' },
+          ]
+        },
+        {
+          text: '3. Estructuras de Datos y Métodos Modernos',
+          items: [
+            { text: '3.1 Arrays y métodos esenciales', link: '/javascript/09-arrays-metodos-esenciales' },
+            { text: '3.2 Objetos literales, propiedades y métodos', link: '/javascript/10-objetos-literales-metodos' },
+            { text: '3.3 Desestructuración y Spread / Rest (...)', link: '/javascript/11-desestructuracion-spread-rest' },
+            { text: '3.4 Template Literals, Fechas y JSON', link: '/javascript/12-strings-fechas-json' },
+          ]
         }
       ],
 
