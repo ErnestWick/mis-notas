@@ -16,6 +16,11 @@ features:
     details: "Domina la terminal desde cero: navegación, gestión de archivos, permisos y administración del sistema."
     link: /linux/01-navegacion
     linkText: Ir al módulo
+  - icon: 🛠️
+    title: Administración y Mantenimiento Linux
+    details: "Guía práctica para el día a día: instalación de apps, espacio en disco, limpieza, rendimiento, redes y respaldos."
+    link: /administracion-linux/01-primeros-pasos
+    linkText: Ir al módulo
   - icon: 🔀
     title: Git y GitHub
     details: "Control de versiones desde cero: commits, ramas, fusión de código, trabajo remoto y flujos en equipo."

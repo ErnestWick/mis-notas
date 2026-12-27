@@ -8,6 +8,7 @@ export default defineConfig({
     nav: [
       { text: 'Inicio', link: '/' },
       { text: 'Comandos Linux', link: '/linux/01-navegacion' },
+      { text: 'Admin. Linux', link: '/administracion-linux/01-primeros-pasos' },
       { text: 'Git y GitHub', link: '/git/01-introduccion-y-arquitectura' },
       { text: 'JavaScript', link: '/javascript/01-introduccion-entorno' }
     ],
@@ -31,7 +32,8 @@ export default defineConfig({
             { text: '2.4 Propietarios y grupos (chown)', link: '/linux/08-propietarios-y-grupos' },
             { text: '2.5 Enlaces simbólicos y duros (ln)', link: '/linux/09-enlaces-ln' },
           ]
-        },{
+        },
+        {
           text: '3. Búsqueda, Filtros y Flujo de Datos',
           items: [
             { text: '3.1 Búsqueda de archivos y comandos (find, which, whereis)', link: '/linux/10-busqueda-find-which-whereis' },
@@ -67,6 +69,23 @@ export default defineConfig({
           ]
         }
       ],
+
+      '/administracion-linux/': [
+        {
+          text: 'Administración y Mantenimiento Linux',
+          items: [
+            { text: '1. Primeros Pasos y Orientación', link: '/administracion-linux/01-primeros-pasos' },
+            { text: '2. Instalación de Aplicaciones', link: '/administracion-linux/02-instalar-aplicaciones' },
+            { text: '3. Espacio en Disco', link: '/administracion-linux/03-espacio-disco' },
+            { text: '4. Limpieza y Mantenimiento', link: '/administracion-linux/04-limpieza-sistema' },
+            { text: '5. Rendimiento y Procesos', link: '/administracion-linux/05-rendimiento-procesos' },
+            { text: '6. Atajos y Productividad', link: '/administracion-linux/06-atajos-productividad' },
+            { text: '7. Búsqueda de Archivos', link: '/administracion-linux/07-busqueda-archivos' },
+            { text: '8. Redes y Respaldos', link: '/administracion-linux/08-redes-respaldos' },
+          ]
+        }
+      ],
+
       '/git/': [
         {
           text: '1. Fundamentos y Primeros Pasos',
@@ -75,7 +94,6 @@ export default defineConfig({
             { text: '1.2 Instalación y configuración inicial', link: '/git/02-instalacion-y-configuracion' },
             { text: '1.3 Iniciar y clonar repositorios', link: '/git/03-iniciar-y-clonar' },
             { text: '1.4 El ciclo diario de trabajo', link: '/git/04-ciclo-diario' },
-
           ]
         },
         {
@@ -115,7 +133,7 @@ export default defineConfig({
             { text: '5.4 Etiquetas y Releases (git tag)', link: '/git/21-etiquetas-y-releases' },
           ]
         },
-           {
+        {
           text: '6. Estrategias de Trabajo en Equipo (Workflows)',
           items: [
             { text: '6.1 Modelos de ramificación', link: '/git/22-modelos-de-ramificacion' },
@@ -140,8 +158,7 @@ export default defineConfig({
         },
       ],
 
-      '/javascript/': 
-      [
+      '/javascript/': [
         {
           text: '1. Fundamentos y Control de Flujo',
           items: [
@@ -196,8 +213,6 @@ export default defineConfig({
           ]
         }
       ],
-
-      
     }
   }
 })
