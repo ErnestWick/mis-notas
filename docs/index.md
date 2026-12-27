@@ -31,4 +31,9 @@ features:
     details: "Fundamentos del lenguaje desde cero: variables, control de flujo, funciones, estructuras de datos y asincronía con ejemplos prácticos."
     link: /javascript/01-introduccion-entorno
     linkText: Ir al módulo
+  - icon: 🗄️
+    title: SQL Server y T-SQL
+    details: "De cero a gurú: modelado de datos, consultas avanzadas, CTEs, Window Functions, procedimientos almacenados y optimización."
+    link: /sql/01-introduccion-arquitectura
+    linkText: Ir al módulo
 ---

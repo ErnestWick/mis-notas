@@ -10,7 +10,8 @@ export default defineConfig({
       { text: 'Comandos Linux', link: '/linux/01-navegacion' },
       { text: 'Admin. Linux', link: '/administracion-linux/01-primeros-pasos' },
       { text: 'Git y GitHub', link: '/git/01-introduccion-y-arquitectura' },
-      { text: 'JavaScript', link: '/javascript/01-introduccion-entorno' }
+      { text: 'JavaScript', link: '/javascript/01-introduccion-entorno' },
+      { text: 'SQL Server', link: '/sql/01-introduccion-arquitectura' }
     ],
     sidebar: {
       '/linux/': [
@@ -210,6 +211,88 @@ export default defineConfig({
             { text: '6.2 Eventos del usuario y formularios', link: '/javascript/21-eventos-formularios' },
             { text: '6.3 Almacenamiento local (localStorage)', link: '/javascript/22-almacenamiento-local' },
             { text: '6.4 Recetario de proyectos y retos finales', link: '/javascript/23-recetario-proyectos' },
+          ]
+        }
+      ],
+      '/sql/': [
+        {
+          text: '1. Fundamentos y Entorno SQL Server',
+          items: [
+            { text: '1.1 Arquitectura de SQL Server y SSMS', link: '/sql/01-introduccion-arquitectura' },
+            { text: '1.2 Tipos de datos en T-SQL', link: '/sql/02-tipos-datos-tsql' },
+            { text: '1.3 Creación de bases y tablas (DDL)', link: '/sql/03-ddl-bases-tablas' },
+          ]
+        },
+        {
+          text: '2. Integridad y Modelado Profesional',
+          items: [
+            { text: '2.1 Primary Key, IDENTITY y UUID', link: '/sql/04-primary-key-identity' },
+            { text: '2.2 Foreign Key e integridad referencial', link: '/sql/05-foreign-key-integridad' },
+            { text: '2.3 Constraints y Normalización', link: '/sql/06-constraints-normalizacion' },
+          ]
+        },
+        {
+          text: '3. Consultas Básicas y DML',
+          items: [
+            { text: '3.1 INSERT, SELECT, WHERE y OUTPUT', link: '/sql/07-insert-select-where' },
+            { text: '3.2 Operadores y manejo de NULL', link: '/sql/08-operadores-nulos' },
+            { text: '3.3 Ordenamiento y Paginación', link: '/sql/09-ordenamiento-paginacion' },
+            { text: '3.4 UPDATE, DELETE y MERGE', link: '/sql/10-update-delete-merge' },
+          ]
+        },
+        {
+          text: '4. Agregaciones y Reportes',
+          items: [
+            { text: '4.1 GROUP BY, HAVING y agregaciones', link: '/sql/11-agregaciones-group-by' },
+            { text: '4.2 Lógica condicional (CASE, IIF)', link: '/sql/12-case-logica-condicional' },
+            { text: '4.3 Funciones de texto, fechas y conversión', link: '/sql/13-funciones-texto-fechas' },
+          ]
+        },
+        {
+          text: '5. Uniones (JOINs) y Conjuntos',
+          items: [
+            { text: '5.1 INNER JOIN y LEFT JOIN', link: '/sql/14-inner-left-join' },
+            { text: '5.2 FULL, CROSS y SELF JOIN', link: '/sql/15-full-cross-self-join' },
+            { text: '5.3 UNION, INTERSECT, EXCEPT y APPLY', link: '/sql/16-operadores-conjuntos' },
+          ]
+        },
+        {
+          text: '6. Subconsultas y CTEs (Senior)',
+          items: [
+            { text: '6.1 Subconsultas y EXISTS', link: '/sql/17-subconsultas-exists' },
+            { text: '6.2 Expresiones de Tabla Común (CTEs)', link: '/sql/18-ctes-with' },
+            { text: '6.3 CTEs Recursivos (Árboles y Jerarquías)', link: '/sql/19-ctes-recursivos' },
+          ]
+        },
+        {
+          text: '7. Window Functions (Analítica)',
+          items: [
+            { text: '7.1 OVER, PARTITION BY y Ranking', link: '/sql/20-window-ranking' },
+            { text: '7.2 LAG, LEAD y Acumulados móviles', link: '/sql/21-window-lag-lead-acumulados' },
+          ]
+        },
+        {
+          text: '8. Transacciones y Seguridad',
+          items: [
+            { text: '8.1 Transacciones ACID y TRY...CATCH', link: '/sql/22-transacciones-try-catch' },
+            { text: '8.2 Aislamiento, Bloqueos y Deadlocks', link: '/sql/23-aislamiento-bloqueos' },
+            { text: '8.3 Usuarios, Roles, Permisos y SQLi', link: '/sql/24-seguridad-permisos' },
+          ]
+        },
+        {
+          text: '9. Programación en T-SQL',
+          items: [
+            { text: '9.1 Vistas y Funciones (UDF)', link: '/sql/25-vistas-funciones' },
+            { text: '9.2 Procedimientos Almacenados (SP)', link: '/sql/26-stored-procedures' },
+            { text: '9.3 Triggers y Auditoría', link: '/sql/27-triggers-auditoria' },
+          ]
+        },
+        {
+          text: '10. Optimización y Arquitectura (Gurú)',
+          items: [
+            { text: '10.1 Índices Clustered, Non-Clustered e INCLUDE', link: '/sql/28-indices-clustered-nonclustered' },
+            { text: '10.2 Planes de Ejecución y SARGability', link: '/sql/29-planes-ejecucion-tuning' },
+            { text: '10.3 Respaldos, Mantenimiento y DBCC', link: '/sql/30-respaldos-mantenimiento-dba' },
           ]
         }
       ],
