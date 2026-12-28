@@ -83,6 +83,7 @@ export default defineConfig({
             { text: '6. Atajos y Productividad', link: '/administracion-linux/06-atajos-productividad' },
             { text: '7. Búsqueda de Archivos', link: '/administracion-linux/07-busqueda-archivos' },
             { text: '8. Redes y Respaldos', link: '/administracion-linux/08-redes-respaldos' },
+        { text: '09. Personalización del entorno', link: '/administracion-linux/09-personalizacion-entorno' },
           ]
         }
       ],
